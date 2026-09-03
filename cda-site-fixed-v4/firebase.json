@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "cda-website-78020",
     "public": "public",
     "ignore": [
       "firebase.json",
